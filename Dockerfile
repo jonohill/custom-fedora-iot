@@ -4,7 +4,7 @@ ARG IMAGE_BASE=quay.io/fedora/fedora-iot
 
 # This points to the very latest (usually prerelease)
 # It's mainly here to cause rebuilds when renovate updates it
-ARG IMAGE_TAG=46@sha256:20a3b59ad85cec8d5f6f0f40cc943bc013147b00a37fa434dbf6be12b574fa63
+ARG IMAGE_TAG=46@sha256:a9cb6a51f91b498917105c231960fe629cc440518c84e86563599e61ba90fc76
 
 FROM ${IMAGE_BASE}:${IMAGE_TAG}
 
